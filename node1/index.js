@@ -23,7 +23,7 @@ app.get('/', (req, res) => {
 app.get('/health', (req, res) => {
     res.status(200).json({
         status: 'success',
-        message: 'Application is healthy.'
+        message: 'Application is healthy..'
     });
 });
 
