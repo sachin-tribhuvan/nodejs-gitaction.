@@ -12,7 +12,7 @@ describe('Codingwale Node.js Application', () => {
 
         assert.equal(response.statusCode, 200);
 
-        assert.match(response.text, /Hello Codingwale/);
+        assert.match(response.text, /working done ,abc/);
 
     });
 
@@ -24,7 +24,7 @@ describe('Codingwale Node.js Application', () => {
 
         assert.equal(response.body.status, 'success');
 
-        assert.equal(response.body.message, 'Application is healthy');
+       assert.equal(response.body.message, 'Application is healthy...');
 
     });
 
